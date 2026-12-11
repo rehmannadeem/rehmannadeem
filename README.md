@@ -1,8 +1,8 @@
 # Rehman Nadeem
 
-### Founder, Armans.AI | Generative AI and workflow automation | IT systems and network support
+### Technical Co-founder, Armans.AI | Generative AI and workflow automation | IT systems and network support
 
-I run Armans.AI, a digital AI automation agency, and manage IT and telecom for Geo TV’s Lahore bureau. My career in systems and networking began in 2001. I work with teams that need a technical problem diagnosed, a queue of records checked, or a repetitive process automated.
+I’m the technical co-founder of Armans.AI, a digital AI automation agency, and I manage IT and telecom for Geo TV’s Lahore bureau. My career in systems and networking began in 2001. I work with teams that need a technical problem diagnosed, a queue of records checked, or a repetitive process automated.
 
 I’ve supported seven stations across Punjab and trained more than 100 reporters, correspondents and camera operators. Earlier roles included Windows Server and 20 TB of RAID storage at Filmazia, and Active Directory, routing and switching on a network serving over 30 clients at SkyCom.
 
