@@ -1,14 +1,22 @@
 # Rehman Nadeem
 
-### Technical Co-founder, Armans.AI | Generative AI and workflow automation | IT systems and network support
+### Technical Co-founder, Armans.AI | AI mentor | Generative AI and workflow automation | IT operations
 
-I’m the technical co-founder of Armans.AI, a digital AI automation agency, and I manage IT and telecom for Geo TV’s Lahore bureau. My career in systems and networking began in 2001. I work with teams that need a technical problem diagnosed, a queue of records checked, or a repetitive process automated.
+I co-founded Armans.AI, a digital AI automation agency and AI mentorship practice, with my wife, Sania Yousuf, and I lead it on the technical side: solution architecture, delivery and the AI mentorship programme. I also manage IT and telecom for Geo TV’s Lahore bureau. My career in systems and networking began in 2001. I work with teams that need a technical problem diagnosed, a queue of records checked, or a repetitive process automated.
 
 I’ve supported seven stations across Punjab and trained more than 100 reporters, correspondents and camera operators. Earlier roles included Windows Server and 20 TB of RAID storage at Filmazia, and Active Directory, routing and switching on a network serving over 30 clients at SkyCom.
 
 **Available from Lahore, Pakistan (UTC+5)** for remote support, systems and network operations, data verification and reporting, and AI automation projects with businesses and agencies. I agree working-hour overlap for each assignment.
 
-[Armans.AI](https://global.armans.ai) · [Agency partnerships](https://global.armans.ai/agencies/) · [LinkedIn](https://www.linkedin.com/in/rehman-nadeem-1b4002390/) · [hello@armans.ai](mailto:hello@armans.ai)
+[Armans.AI](https://armans.ai) · [AI mentorship](https://armans.ai/services/digital-identity/executive-ai-coaching/) · [Portfolio](https://rehmannadeem.github.io/) · [LinkedIn](https://www.linkedin.com/in/rehman-nadeem-1b4002390/) · [hello@armans.ai](mailto:hello@armans.ai)
+
+## AI mentorship
+
+AI can now recall information and apply a procedure in seconds. The human skill that matters most is understanding: knowing why a step works, judging whether a result is right and deciding what the business actually needs. My mentorship trains that judgement on real problems, not memorised commands.
+
+Each one-to-one session starts from a task the person already does: see a safe example, practise it with guidance, then repeat it on your own, with sources and limits kept visible. Sessions are online and in English, for business owners, managers, teams and professionals worldwide. I practise the same method on my own repositories here, with each change specified and tested before it is accepted.
+
+[Book or read more at armans.ai](https://armans.ai/services/digital-identity/executive-ai-coaching/)
 
 ## Work you can inspect
 
