@@ -1,8 +1,14 @@
 # Rehman Nadeem
 
-### Technical Co-founder, Armans.AI | AI mentor | Generative AI and workflow automation | IT operations
+### Client-Facing Technology Solutions Architect | Technology Operations · Business Systems Integration · AI Mentorship
 
-I co-founded Armans.AI, a digital AI automation agency and AI mentorship practice, with my wife, Sania Yousuf, and I lead it on the technical side: solution architecture, delivery and the AI mentorship programme. I also manage IT and telecom for Geo TV’s Lahore bureau. My career in systems and networking began in 2001. I work with teams that need a technical problem diagnosed, a queue of records checked, or a repetitive process automated.
+I bring 25 years of corporate technology experience to the design of dependable solutions for real business needs. My work connects operational diagnosis, business requirements, system architecture, data and workflow integration, service reliability, stakeholder coordination and structured handover.
+
+My career in demanding technology environments has shaped a business-first approach: understand the problem, choose proportionate technology, validate the result and enable people to operate it confidently. Today I extend that foundation through responsible AI-assisted solution delivery, tested integration workflows and practical mentorship.
+
+I combine an MSc in Computer Science with extensive corporate technology operations, technical deployments, integration, incident recovery and team enablement. My portfolio separates actual career outcomes from controlled demonstrations and shows the reasoning, implementation evidence and limitations behind each solution.
+
+I co-founded Armans.AI, a digital AI automation agency and AI mentorship practice, with my wife, Sania Yousuf, and I lead its technical side: solution architecture, delivery and AI mentorship. I also manage IT and telecom for Geo TV’s Lahore bureau.
 
 I’ve supported seven stations across Punjab and trained more than 100 reporters, correspondents and camera operators. Earlier roles included Windows Server and 20 TB of RAID storage at Filmazia, and Active Directory, routing and switching on a network serving over 30 clients at SkyCom.
 
@@ -19,6 +25,8 @@ Each one-to-one session starts from a task the person already does: see a safe e
 [Book or read more at armans.ai](https://armans.ai/services/digital-identity/executive-ai-coaching/)
 
 ## Work you can inspect
+
+Business problem → architectural decision → implementation → tested evidence → handover.
 
 | Open the project | What you can check |
 |---|---|
